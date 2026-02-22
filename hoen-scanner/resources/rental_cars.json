@@ -1,0 +1,27 @@
+[
+  {
+    "city": "petalborough",
+    "title": "Petalborough Compact Car",
+    "kind": "car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petalborough SUV Rental",
+    "kind": "car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Economy Car",
+    "kind": "car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Luxury Sedan",
+    "kind": "car"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shaleport City Hatchback",
+    "kind": "car"
+  }
+]

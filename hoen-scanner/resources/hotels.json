@@ -1,0 +1,22 @@
+[
+  {
+    "city": "petalborough",
+    "title": "Petalborough Grand Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petalborough Budget Inn",
+    "kind": "hotel"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Riverside Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shaleport Seaview Resort",
+    "kind": "hotel"
+  }
+]
